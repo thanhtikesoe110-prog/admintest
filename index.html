@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Yanant Thit</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <!-- Browser Tab bar Logo -->
+    <link rel="icon" type="YnTBistro" href="img/logo.jpeg">
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner"
+            class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-xxl position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 px-lg-5 py-3 py-lg-0">
+                <a href="" class="navbar-brand p-0">
+                    <h1 class="text-primary m-0"> <img src="img/logo.jpeg" alt="Logo" class="rounded-circle me-3"
+                            style="width: 60px; height: 60px; object-fit: cover;">YnT Bistro</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0 pe-4">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <!-- <a href="service.html" class="nav-item nav-link">Service</a> -->
+                        <a href="#" class="nav-item nav-link">Pravite Event</a>
+                        <a href="#" class="nav-item nav-link">Location</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Menu</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="menu/Foodmenu.pdf" class="dropdown-item">Food Menu</a>
+                                <a href="#" class="dropdown-item">Drink menu</a>
+                            </div>
+                        </div>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="https://wa.me/86258991" class="dropdown-item">Booking</a>
+                                <a href="team.html" class="dropdown-item">Our Team</a>
+                                <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="https://wa.me/86258991" target="_blank" width="100%" class="btn btn-primary py-2 px-4">
+                        Book A Table</a>
+
+                </div>
+            </nav>
+
+            <div class="container-xxl py-5 bg-dark hero-header mb-5">
+                <div class="container my-5 py-5">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <h1 class="display-3 text-white animated slideInLeft">Enjoy Our<br>Delicious Meal</h1>
+                            <p class="text-white animated slideInLeft mb-4 pb-2">
+                                For Many, Yananthit became more than just a restaurant. It was a place where every dish
+                                carried warmth and comfort where familiar Flavours felt like an embrace and memories of
+                                home lingered with every bit.
+                            </p>
+                            <p class="text-white animated slideInLeft mb-4 pb-2">
+                                That Same heart continues today at YnT Bistro. We honour the soul of authentic Burmese
+                                Cooking while adding our own fresh touches, blending tradition with new inspirations.
+                                Every plate is an invitaion to gather, to Shate and to Feel at home.
+                            </p>
+                            <a href="https://wa.me/86258991" target="_blank" width="100%"
+                                class="btn btn-primary py-2 px-4">
+                                Book A Table</a>
+                        </div>
+                        <!-- <div class="col-lg-6 text-center text-lg-end overflow-hidden">
+                            <img class="img-fluid" src="img/hero.png" alt="">
+                        </div> -->
+                        <div class="col-lg-6 text-center text-lg-end overflow-hidden">
+                            <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+
+                                    <div class="carousel-item active">
+                                        <img src="img/hero.jpeg" class="img-fluid rounded-circle" alt="Menu 1"
+                                            style="width: 100%; max-width: 450px;">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="img/hero-2.jpeg" class="img-fluid rounded-circle" alt="Menu 2"
+                                            style="width: 100%; max-width: 450px;">
+                                    </div>
+
+                                    <!-- <div class="carousel-item">
+                <img src="img/hero-3.jpeg" class="img-fluid rounded-circle" alt="Menu 3" style="width: 100%; max-width: 450px;">
+            </div> -->
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Service Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-user-tie text-primary mb-4"></i>
+                                <h5>Chefs</h5>
+                                <p>Excellent Skill and innovation on recipes. Operation Manager and team will be serving
+                                    as friendly service. YnT Bistro is perfect place to have meal.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-utensils text-primary mb-4"></i>
+                                <h5>Quality Food</h5>
+                                <p>Our Chef are dedicated to crafting every dish with precision and care, ensuring a
+                                    premium dining experience in every bite.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-map-marker text-primary mb-4"></i>
+                                <h5>Place</h5>
+                                <p>To make everyone entering the establishment feel at home and find their atmosphere.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-beer text-primary mb-4"></i>
+                                <h5>Bevrage</h5>
+                                <p>Expert mixology at its best. Our serasoned bartender is ready to craft the perfect
+                                    cocktail to match your taste.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Service End -->
+        <!-- About Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6 text-start">
+                                <img class="img-fluid rounded w-100 wow zoomIn" data-wow-delay="0.1s"
+                                    src="img/about-1.jpg">
+                            </div>
+                            <div class="col-6 text-start">
+                                <img class="img-fluid rounded w-75 wow zoomIn" data-wow-delay="0.3s"
+                                    src="img/about-2.jpg" style="margin-top: 25%;">
+                            </div>
+                            <div class="col-6 text-end">
+                                <img class="img-fluid rounded w-75 wow zoomIn" data-wow-delay="0.5s"
+                                    src="img/about-3.jpg">
+                            </div>
+                            <div class="col-6 text-end">
+                                <img class="img-fluid rounded w-100 wow zoomIn" data-wow-delay="0.7s"
+                                    src="img/about-4.jpg">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h5 class="section-title ff-secondary text-start text-primary fw-normal">About Us</h5>
+                        <h1 class="mb-4">Welcome to YnT Bistro</h1>
+                        <p class="mb-4">After 17 years, YNT Bistro remains firmly established in Singapore’s food scene.
+                            Its journey is a remarkable milestone — one built on a deep love for tradition, dedication
+                            to quality, and sincere care for every customer.</p>
+                        <div class="row g-4 mb-4">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center border-start border-5 border-primary px-3">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">17
+                                    </h1>
+                                    <div class="ps-4">
+                                        <p class="mb-0">Years of</p>
+                                        <h6 class="text-uppercase mb-0">Experience</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="btn btn-primary py-3 px-5 mt-2" href="about.html">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+        <!-- what Going on -->
+        <div class="container-xxl py-5 wow fadeInUp">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Event</h5>
+                    <h1 class="mb-5">What Going On</h1>
+                </div>
+                <div id="event-container" class="row  wow fadeInUp"></div>
+                <ul id="pagination" class="pagination"></ul>
+                <div class="modal fade" id="eventDetailsModal" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-xl">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="eventModalTitle"></h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <img src="" id="modalEventImage" class="img-fluid rounded shadow-sm"
+                                            alt="Event Image">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p id="modalEventDescription" class="lead"></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <a href="https://wa.me/86258991" target="_blank" class="btn btn-success"
+                                    style="background-color: #25D366; border: none;">
+                                    <i class="fab fa-whatsapp"></i> Booking</a>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- what Going On -->
+        <!-- Testimonial Start -->
+        <div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="text-center">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Testimonial</h5>
+                    <h1 class="mb-5">Our Clients Say!!!</h1>
+                </div>
+                <div class="owl-carousel testimonial-carousel">
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>It’s so interesting and rare to find a Burmese restaurant bar! And they serve great craft
+                            beers too! I ordered the City of Gold IPL but I got to try the Birds of Paradise white IPA
+                            and the Ondeh Ondeh porter too! All of which were good 👍 I had the crispy rice infused pork
+                            neck, which was yummy!</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg"
+                                style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Lingual Tan</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Very nice spot to grab a beer. The usual suspects (Guinness, Stella, Erdinger etc.) are on
+                            tap, and they serve pretty great craft beers from Sunbird too. The food is amazing and the
+                            happy hour deals are superb. I'm told more craft beers will be available soon. The vibe at
+                            night is so wonderful and chilled for a few pints.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-2.jpg"
+                                style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Arr Mann</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Service was friendly and attentive, and the food definitely did not disappoint! The menu is
+                            an interesting mix of fusion and Burmese cuisine, great if you’re looking for a full meal or
+                            just snacking with drinks. Can’t really choose a favourite dish in particular cause all were
+                            so tasty - the fried eel, fried frog, beef stew, tea leaf salad and ox tongue. Unique,
+                            flavorful, and worth trying.
+                            Great spot for anyone who enjoys exploring bold flavors and something a little different.
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-3.jpg"
+                                style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Ccheryl lim yj</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-transparent border rounded p-4">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>Me and my family sitting outdoor, and order 2 lychee and classic mojito and it was 1 of the
+                            best tried so far
+                            -customer from faber hotel</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-4.jpg"
+                                style="width: 50px; height: 50px;">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Gordon Yong</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+        <!-- Footer Start -->
+        <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container py-5">
+                <div class="row g-5 ">
+                    <div class="col-lg col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">YnT Bistro</h4>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>404, Telok Blangah Street,Singapore
+                            098840</p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+65 8625 8991</p>
+                        <p class="mb-2"><i class="fa fa-envelope me-3"></i>yntbistro@gmail.com</p>
+                        <div class="d-flex pt-2">
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">YnT GOpening
+                        </h4>
+                        <h5 class="text-light fw-normal">Monday - Sunday</h5>
+                        <p>11:00AM - 11.59PM</p>
+                        <h5 class="text-light fw-normal">Last Order</h5>
+                        <p> 11:15PM - Food</p>
+                        <p> 11:45PM - Drink</p>
+                    </div>
+                    <div class="col-lg col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4"> YNT Restaurant
+                        </h4>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>111 North Bridge Road, B1-07 ( C )
+                            Peninsula Plaza,
+                            Singapore 179098</p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+65 69806851</p>
+                        <p class="mb-2"><i class="fa fa-envelope me-3"></i>yanantthitsg@gmail.com</p>
+                        <div class="d-flex pt-2">
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">YNT Opening
+                        </h4>
+                        <h5 class="text-light fw-normal">Monday - Sunday</h5>
+                        <p>11:00AM - 11.59PM</p>
+                        <h5 class="text-light fw-normal">Last Order</h5>
+                        <p> 11:15PM - Food</p>
+                        <p> 11:45PM - Drink</p>
+                    </div>
+                    <div class="col-lg col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Company</h4>
+                        <a class="btn btn-link" href="about.html">About Us</a>
+                        <a class="btn btn-link" href="contact.html">Contact Us</a>
+                        <a class="btn btn-link" href="booking.html">Reservation</a>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="copyright">
+                    <div class="row">
+                        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                            &copy; <a class="border-bottom" href="#">YnT Bistro</a>, Copyright 2026.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/events.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
